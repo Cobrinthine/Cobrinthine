@@ -1,4 +1,32 @@
-I'm a full-stack developer who _can_ do web, but doesn't like it very much. Also a database administrator with some experience with the cloud.
+Hey there 👋 I'm a full-stack developer with a strong preference for the backend. Also a database administrator with experience in AWS' cloud stack.
+
+My passion is making little tools and projects for others to enjoy! You probably visited my profile from one of those yourself.
+
+### What I did
+
+I was an administrator for a Minecraft server (Phantazm). I was additionally a:
+
+- Configuration lead, including teaching others on how to use our robust configuration system
+- Database advisor/designer
+- Game designer, player feedback facilitator
+- Writer of development logs, documentation maintainer
+- Junior developer and tester on Windows
+
+GitHub counts my README commits but it doesn't [count](https://github.com/PhantazmNetwork/PhantazmServer/wiki/Damage-API) [my](https://github.com/PhantazmNetwork/PhantazmServer/wiki/Mob-Configuration-(Skills)) [wiki](https://github.com/PhantazmNetwork/PhantazmServer/wiki/Mob-Configuration-(Overview)) [contributions.](https://github.com/PhantazmNetwork/PhantazmServer/wiki/Docker-%E2%80%90-Common-Issues-on-Windows) 😒
+
+### What I'm doing
+
+I'm working on tooling for Hytale modders. These include:
+
+- [CodecHelper](https://github.com/Echoes-from-Beyond/echoes-from-beyond/tree/main/codechelper) - an annotation-based alternative to the Hytale Codec API, meant for avoiding the complexities of a standard Codec implementation. I helped review, test and suggest features based on experience.
+
+- [DialogueLib](https://github.com/Echoes-from-Beyond/echoes-from-beyond/tree/main/dialoguelib) - an asset-based system for adding NPC conversations to your Hytale mod.
+
+I've participated in various contests in that same space. My team got #2 in HytaleModding's second modjam!
+
+I miiiight be working on a standalone game too 👀
+
+### And finally...
 
 **My languages:**
 - C#
@@ -7,42 +35,19 @@ I'm a full-stack developer who _can_ do web, but doesn't like it very much. Also
 - TypeScript
 - JavaScript
 - Various SQL dialects
-
-I also know Prolog, but I've no idea what to use it for.
+- Prolog
 
 **Databases:**
 - SQL Server
 - PostgreSQL
 - MongoDB
-- a bit of MariaDB
-- DynamoDB is barely more than a toy, but I suppose that I know that one too
+- MariaDB
+- DynamoDB
 
-**Cloud technologies:**
+**Other tech:**
 - AWS
-- Very minor exposure to Azure
-
-**Other things you need to know:**
-
-I (begrudgingly) know Angular and Node.js-based technologies like ExpressJS, but I'm not an advocate for web on the backend. I also (sort of) know ASP.NET and Razor.
-
-I have professional experience writing system prompts for OpenAI and Anthropic LLMs as part of a REST API. Not an AI-bro, but this is something that I can do 🤷‍♂️
-
-### Formerly a Phantazm administrator, where I was a:
-
-- Developer-in-training
-
-- Primary lab rat for testing on Windows
-
-- Database advisor/designer
-
-- Configuration lead
-
-- Game designer and player feedback facilitator
-
-- Writer of the development logs (Discord server only)
-
-- Documentation maintainer
-
-GitHub counts my README commits but it doesn't [count](https://github.com/PhantazmNetwork/PhantazmServer/wiki/Damage-API) [my](https://github.com/PhantazmNetwork/PhantazmServer/wiki/Mob-Configuration-(Skills)) [wiki](https://github.com/PhantazmNetwork/PhantazmServer/wiki/Mob-Configuration-(Overview)) [contributions.](https://github.com/PhantazmNetwork/PhantazmServer/wiki/Docker-%E2%80%90-Common-Issues-on-Windows) 😒
-
-### Now modding for Hytale!
+- LLM-based APIs, from writing system prompts to RAG setups
+- Angular
+- Web API tech, e.g. FastAPI (Python) and ExpressJS (Node.js)
+- ASP.NET/Razor/Blazor
+- XML and XAML-based UI technologies, such as WPF and Android UI
