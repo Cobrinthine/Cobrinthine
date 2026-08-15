@@ -22,7 +22,7 @@ I'm working on tooling for Hytale modders. These include:
 
 - [DialogueLib](https://github.com/Echoes-from-Beyond/echoes-from-beyond/tree/main/dialoguelib) - an asset-based system for adding NPC conversations to your Hytale mod.
 
-I've participated in various contests in that same space. My team got #2 in HytaleModding's second modjam!
+I've participated in various contests in that same space. [My team](https://github.com/HytaleJams/last-dragon) got #2 in HytaleModding's second modjam!
 
 I miiiight be working on a standalone game too 👀
 
